@@ -148,8 +148,8 @@ for comp_path in ("apps/web", "infra/terraform/supabase", "infra/db-migrate"):
 footer = (tree / "apps/web/components/ui/Footer/Footer.tsx").read_text()
 if 'href="https://github.com/vercel/nextjs-subscription-payments"' not in footer:
     bad("the footer's link to the upstream template was renamed")
-if "https://subscription-payments.vercel.app/" not in (tree / "apps/web/README.md").read_text():
-    bad("the app README's link to the upstream demo was renamed")
+if "https://github.com/vercel/nextjs-subscription-payments" not in (tree / "apps/web/README.md").read_text():
+    bad("the app README's link to the upstream template was renamed")
 if f'"{repo}-web-${{ORUN_ENVIRONMENT}}"' not in (tree / "apps/web/component.yaml").read_text():
     bad("the deploy pushes the service-role secret to a Worker not named for the product")
 
