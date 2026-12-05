@@ -2,7 +2,7 @@
 
 A subscription site from Vercel's
 [Next.js Subscription Payments Starter](https://github.com/vercel/nextjs-subscription-payments)
-(MIT, see `LICENSE`; its demo is https://subscription-payments.vercel.app/),
+(MIT, see `LICENSE`),
 running on Cloudflare Workers + Static Assets:
 
 - Secure user management and authentication with Supabase Auth — password,
